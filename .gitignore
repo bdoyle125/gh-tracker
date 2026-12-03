@@ -1,0 +1,24 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+node_modules
+.DS_Store
+dist
+dist-ssr
+coverage
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.sw?
+
+*.tsbuildinfo
+.eslintcache
+
+# Backups exported from the app contain your notes
+gh-tracker-backup-*.json
